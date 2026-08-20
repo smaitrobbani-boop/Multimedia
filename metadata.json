@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Penjadwalan Ruangan Multimedia SMA-SMP IT Albashiroh Turen",
+  "description": "Aplikasi Penjadwalan Ruangan Multimedia Sekolah SMA - SMP IT Albashiroh Turen untuk pengelolaan jadwal, pencegahan bentrok, master data guru dan kelas, serta laporan bulanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
